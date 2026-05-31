@@ -1,0 +1,16 @@
+.vs/
+**/.vs/
+**/x64/
+**/Debug/
+**/Release/
+**/*.log
+**/*.user
+**/*.VC.db
+**/*.VC.VC.opendb
+**/*.suo
+**/*.ipch
+**/*.opensdf
+**/*.sdf
+**/*.cache
+**/*.lastbuildstate
+OpenGL_Polygon_Project/OpenGL P.*/
